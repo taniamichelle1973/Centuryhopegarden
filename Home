@@ -1,0 +1,143 @@
+<!-- Hero Section -->
+<!-- wp:cover {"url":"https://example.com/garden-hero.jpg","dimRatio":40,"overlayColor":"dark-green","minHeight":400,"align":"full"} -->
+<div class="wp-block-cover alignfull" style="min-height:400px">
+  <span aria-hidden="true" class="wp-block-cover__background has-dark-green-background-color has-background-dim"></span>
+  <img class="wp-block-cover__image-background" alt="" src="https://example.com/garden-hero.jpg"/>
+  <div class="wp-block-cover__inner-container">
+    <!-- wp:heading {"textAlign":"center","level":1,"textColor":"white"} -->
+    <h1 class="has-text-align-center has-white-color has-text-color">Growing Together in Century, Florida</h1>
+    <!-- /wp:heading -->
+
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+      <!-- wp:button {"backgroundColor":"green","textColor":"white"} -->
+      <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-green-background-color has-text-color has-background">Volunteer with Us</a></div>
+      <!-- /wp:button -->
+    </div>
+    <!-- /wp:buttons -->
+  </div>
+</div>
+<!-- /wp:cover -->
+
+<!-- About Section -->
+<!-- wp:columns -->
+<div class="wp-block-columns">
+  <!-- wp:column -->
+  <div class="wp-block-column">
+    <!-- wp:image {"sizeSlug":"large"} -->
+    <figure class="wp-block-image size-large"><img src="https://example.com/garden-about.jpg" alt=""/></figure>
+    <!-- /wp:image -->
+  </div>
+  <!-- /wp:column -->
+
+  <!-- wp:column -->
+  <div class="wp-block-column">
+    <!-- wp:heading -->
+    <h2>About</h2>
+    <!-- /wp:heading -->
+    <p>Century Hope Garden is a community space where neighbors grow food, share knowledge, and strengthen connections. Join us in planting seeds of hope!</p>
+    <!-- wp:button {"backgroundColor":"green","textColor":"white"} -->
+    <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-green-background-color has-text-color has-background">Learn More</a></div>
+    <!-- /wp:button -->
+  </div>
+  <!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+
+<!-- Events + Garden Updates -->
+<!-- wp:columns -->
+<div class="wp-block-columns">
+  <!-- wp:column -->
+  <div class="wp-block-column">
+    <!-- wp:heading -->
+    <h2>Upcoming Events</h2>
+    <!-- /wp:heading -->
+    <ul>
+      <li><strong>June 15</strong> – Garden Tour</li>
+      <li><strong>July 8</strong> – Weeding Work</li>
+      <li><strong>Aug 12</strong> – Planting Day</li>
+    </ul>
+    <!-- wp:button {"backgroundColor":"green","textColor":"white"} -->
+    <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-green-background-color has-text-color has-background">See All Events</a></div>
+    <!-- /wp:button -->
+  </div>
+  <!-- /wp:column -->
+
+  <!-- wp:column -->
+  <div class="wp-block-column">
+    <!-- wp:heading -->
+    <h2>Garden Updates</h2>
+    <!-- /wp:heading -->
+    <ul>
+      <li><a href="#">New compost bins installed!</a></li>
+      <li><a href="#">Okra harvest in full swing</a></li>
+      <li><a href="#">Fall planting schedule posted</a></li>
+    </ul>
+    <!-- wp:button {"backgroundColor":"green","textColor":"white"} -->
+    <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-green-background-color has-text-color has-background">Read Blog</a></div>
+    <!-- /wp:button -->
+  </div>
+  <!-- /wp:column -->
+</div>
+<!-- /wp:columns -->
+
+<!-- Volunteer Section -->
+<!-- wp:cover {"overlayColor":"green","dimRatio":70,"minHeight":200,"align":"full"} -->
+<div class="wp-block-cover alignfull" style="min-height:200px">
+  <span aria-hidden="true" class="wp-block-cover__background has-green-background-color has-background-dim"></span>
+  <div class="wp-block-cover__inner-container">
+    <!-- wp:heading {"textAlign":"center","level":2,"textColor":"white"} -->
+    <h2 class="has-text-align-center has-white-color has-text-color">Your hands make a difference!</h2>
+    <!-- /wp:heading -->
+    <p class="has-text-align-center has-white-color has-text-color">Come dig, plant, and grow with us.</p>
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+      <!-- wp:button {"backgroundColor":"white","textColor":"green"} -->
+      <div class="wp-block-button"><a class="wp-block-button__link has-green-color has-white-background-color has-text-color has-background">Sign Up to Volunteer</a></div>
+      <!-- /wp:button -->
+    </div>
+    <!-- /wp:buttons -->
+  </div>
+</div>
+<!-- /wp:cover -->
+
+<!-- Tutorials Section -->
+<!-- wp:heading -->
+<h2>Learn With Us</h2>
+<!-- /wp:heading -->
+
+<!-- wp:columns -->
+<div class="wp-block-columns">
+  <div class="wp-block-column"><a href="#"><strong>How to Start Seeds</strong></a></div>
+  <div class="wp-block-column"><a href="#"><strong>Harvesting Okra</strong></a></div>
+  <div class="wp-block-column"><a href="#"><strong>Composting Basics</strong></a></div>
+</div>
+<!-- /wp:columns -->
+
+<!-- Donation Section -->
+<!-- wp:cover {"url":"https://example.com/donation-bg.jpg","dimRatio":40,"overlayColor":"dark-green","minHeight":250,"align":"full"} -->
+<div class="wp-block-cover alignfull" style="min-height:250px">
+  <span aria-hidden="true" class="wp-block-cover__background has-dark-green-background-color has-background-dim"></span>
+  <img class="wp-block-cover__image-background" alt="" src="https://example.com/donation-bg.jpg"/>
+  <div class="wp-block-cover__inner-container">
+    <!-- wp:heading {"textAlign":"center","level":2,"textColor":"white"} -->
+    <h2 class="has-text-align-center has-white-color has-text-color">Support the Garden</h2>
+    <!-- /wp:heading -->
+    <p class="has-text-align-center has-white-color has-text-color">Every dollar helps us buy seeds, tools, and educational supplies.</p>
+    <!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"}} -->
+    <div class="wp-block-buttons">
+      <div class="wp-block-button"><a class="wp-block-button__link has-white-color has-green-background-color has-text-color has-background">Donate Today</a></div>
+    </div>
+    <!-- /wp:buttons -->
+  </div>
+</div>
+<!-- /wp:cover -->
+
+<!-- Footer -->
+<!-- wp:group {"backgroundColor":"dark-green","textColor":"white","align":"full"} -->
+<div class="wp-block-group alignfull has-dark-green-background-color has-white-color has-text-color has-background">
+  <p>📍 440 Hecker Rd, Century, FL</p>
+  <p>📧 info@centuryhopegarden.org</p>
+  <p>🌱 Century Hope Garden – Rooted in Community</p>
+</div>
+<!-- /wp:group -->
